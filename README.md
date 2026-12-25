@@ -33,6 +33,10 @@ The project contains three interactive dashboard pages:
 ## Dashboard Pages
 
 ### 1. Product Sales & Profitability Analysis
+
+<img width="1167" height="662" alt="image" src="https://github.com/user-attachments/assets/3359808e-b8ec-4eca-9750-7baad9e4f11b" />
+
+
 - Total Sales
 - Total Profit
 - Profit Margin %
@@ -44,7 +48,7 @@ The project contains three interactive dashboard pages:
 
 ### 2. Product & Category Analysis
 
-![Product Dashboard](<img width="1168" height="657" alt="image" src="https://github.com/user-attachments/assets/2d1e12e0-218c-47d4-9883-f3b4217a2adc" />)
+(<img width="1168" height="657" alt="image" src="https://github.com/user-attachments/assets/2d1e12e0-218c-47d4-9883-f3b4217a2adc" />)
 
 - Total Products
 - Average Profit
@@ -58,7 +62,7 @@ The project contains three interactive dashboard pages:
 
 ### 3. Country & Geographic Analysis
 
-![Country Dashboard](<img width="1166" height="660" alt="image" src="https://github.com/user-attachments/assets/99e52758-34c9-415b-8c82-f3de35ba7f6e" />)
+(<img width="1166" height="660" alt="image" src="https://github.com/user-attachments/assets/99e52758-34c9-415b-8c82-f3de35ba7f6e" />)
 
 - Sales by Country
 - Profit by Country and Segment
